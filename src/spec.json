@@ -1,0 +1,209 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Gestione delle presenze, degli orari e delle attività svolte nel laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "registro-presenze",
+      "title": "Presenze",
+      "description": "Riepilogo consultabile delle presenze del laboratorio.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenze complete",
+          "value": "5"
+        },
+        {
+          "label": "Uscite da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:00",
+          "12:00",
+          "Esperimenti con carta",
+          "Completa"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:10",
+          "12:00",
+          "Esperimenti con carta",
+          "Completa"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "09:00",
+          "—",
+          "Costruzione di modelli",
+          "Da verificare"
+        ],
+        [
+          "13/05/2026",
+          "Rivo",
+          "09:05",
+          "12:10",
+          "Costruzione di modelli",
+          "Completa"
+        ],
+        [
+          "13/05/2026",
+          "Solea",
+          "09:00",
+          "12:00",
+          "Osservazione delle forme",
+          "Completa"
+        ],
+        [
+          "14/05/2026",
+          "Timo",
+          "09:15",
+          "—",
+          "Osservazione delle forme",
+          "Da verificare"
+        ],
+        [
+          "14/05/2026",
+          "Luma",
+          "09:00",
+          "12:05",
+          "Esperimenti con carta",
+          "Completa"
+        ],
+        [
+          "15/05/2026",
+          "Vela",
+          "09:10",
+          "12:00",
+          "Costruzione di modelli",
+          "Completa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta",
+        "Stato"
+      ]
+    },
+    {
+      "id": "attivita-laboratorio",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività didattiche annotate durante le sessioni.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni con esperimenti",
+          "value": "3"
+        },
+        {
+          "label": "Sessioni di costruzione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Materiali",
+        "Gruppo",
+        "Durata",
+        "Note"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con carta",
+          "Carta, acqua",
+          "Lumo e Vela",
+          "60 min",
+          "Prove di assorbimento"
+        ],
+        [
+          "12/05/2026",
+          "Costruzione di modelli",
+          "Cartoncino, colla",
+          "Nubi e Rivo",
+          "55 min",
+          "Forme geometriche"
+        ],
+        [
+          "13/05/2026",
+          "Osservazione delle forme",
+          "Blocchi sagomati",
+          "Solea e Timo",
+          "50 min",
+          "Classificazione per contorno"
+        ],
+        [
+          "13/05/2026",
+          "Esperimenti con carta",
+          "Carta, acqua",
+          "Luma e Lumo",
+          "60 min",
+          "Confronto tra materiali"
+        ],
+        [
+          "14/05/2026",
+          "Costruzione di modelli",
+          "Cartoncino, colla",
+          "Vela e Nubi",
+          "55 min",
+          "Piccole strutture"
+        ],
+        [
+          "14/05/2026",
+          "Osservazione delle forme",
+          "Blocchi sagomati",
+          "Rivo e Solea",
+          "50 min",
+          "Raccolta delle osservazioni"
+        ],
+        [
+          "15/05/2026",
+          "Esperimenti con carta",
+          "Carta, acqua",
+          "Timo e Luma",
+          "60 min",
+          "Verifica delle ipotesi"
+        ],
+        [
+          "15/05/2026",
+          "Costruzione di modelli",
+          "Cartoncino, colla",
+          "Lumo e Vela",
+          "55 min",
+          "Revisione dei modelli"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Materiali",
+        "Gruppo",
+        "Durata",
+        "Note"
+      ]
+    }
+  ]
+}
